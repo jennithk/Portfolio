@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jennith Pranay Kaile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        h1,
+        h2,
+        h3,
+        p,
+        .bio {
+            color: #fff;
+        }
+        
+        a {
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            color: dodgerblue;
+        }
+        
+        .navbar-custom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: black;
+            border-bottom: 1px solid #222;
+        }
+        
+        .navbar-custom img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+        }
+        
+        .navbar-custom .name {
+            font-weight: 600;
+            font-size: 1.6rem;
+        }
+        
+        .opening-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 90px 50px;
+            background-color: #111;
+        }
+        
+        .opening-section .text {
+            flex: 1;
+            font-size: 2rem;
+            font-weight: 600;
+            padding-right: 30px;
+        }
+        
+        .opening-section .bio {
+            font-size: 1rem;
+            color: #ccc;
+        }
+        
+        .opening-section .image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .opening-section img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+        }
+        
+        .about-section {
+            padding: 50px;
+            background-color: #1a1a1a;
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+        
+        .skills-section {
+            padding: 50px;
+            background-color: #111;
+            text-align: center;
+        }
+        
+        .skills-section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+        
+        .skill-card {
+            background-color: #1a1a1a;
+            border: 1px solid #222;
+            padding: 15px 20px;
+            border-radius: 12px;
+            flex: 0 0 auto;
+            width: 250px;
+            transition: transform 0.3s ease;
+            text-align: left;
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        
+        .skill-card h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .skill-card p {
+            font-size: 1rem;
+        }
+        
+        .projects-section {
+            padding: 50px;
+            background-color: #111;
+        }
+        
+        .projects-section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+        
+        .projects-section .card {
+            background-color: #1a1a1a;
+            margin-bottom: 25px;
+            border: 1px solid #222;
+            transition: transform 0.3s ease;
+        }
+        
+        .projects-section .card:hover {
+            transform: scale(1.03);
+        }
+        
+        .projects-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .projects-section p {
+            font-size: 1rem;
+        }
+        
+        .achievements-section {
+            background-color: #1a1a1a;
+            padding: 50px;
+            text-align: center;
+        }
+        
+        .achievements-section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+        
+        .achievements-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            width: 100%;
+        }
+        
+        .achievements-section .special-card {
+            background-color: #111;
+            border: 1px solid #222;
+            flex: 1 1 30%;
+            min-width: 280px;
+            max-width: 350px;
+            padding: 20px;
+            transition: none;
+        }
+        
+        .achievements-section .special-card:hover {
+            transform: none;
+            box-shadow: none;
+        }
+        
+        .achievements-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .achievements-section p {
+            font-size: 1rem;
+        }
+        
+        .contact-section {
+            padding: 50px;
+            text-align: center;
+            background-color: black;
+        }
+        
+        .contact-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+        
+        .contact-section a {
+            margin: 0 15px;
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+        
+        .contact-section a:hover {
+            color: dodgerblue;
+        }
+        
+        @media (max-width: 768px) {
+            .opening-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 60px 20px;
+            }
+            .opening-section .text {
+                font-size: 1.6rem;
+                padding-right: 0;
+                margin-bottom: 20px;
+            }
+            .opening-section img {
+                width: 200px;
+                height: 200px;
+            }
+            .about-section,
+            .projects-section,
+            .achievements-section,
+            .contact-section,
+            .skills-section {
+                padding: 30px 20px;
+            }
+            .skills-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .skill-card {
+                max-width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar-custom">
+        <img src="./IMG_20230917_211051_688.jpg" alt="Profile">
+        <div class="name">Jennith Pranay Kaile</div>
+    </nav>
+
+    <section class="opening-section">
+        <div class="text">Hello! I’m Jennith
+            <p class="bio" style="font-size: small;">Tech-driven & Creative Mindset | NCC Cadet | National Sports Player | Student at SAHE University</p>
+        </div>
+        <div class="image"><img src="./1000065423 (1).jpg" alt="Jennith"></div>
+    </section>
+
+    <section class="about-section">
+        <p>Hello! I’m Jennith, a student interested in technology, art, and creativity. I’m currently learning web design with HTML and CSS and enjoy experimenting with layouts, colors, and interactive designs. I like exploring new ways to bring ideas to
+            life through digital projects. I’m also interested in filmmaking, especially storytelling through cinematography, and enjoy learning how to convey ideas and emotions visually. I am always curious, learning new skills, and looking for ways
+            to combine technology and creativity.</p>
+    </section>
+
+
+
+    <section class="projects-section">
+        <h2>Projects</h2>
+
+        <a href="./Prototype.html" target="_blank" style="text-decoration: none; color: inherit;">
+            <div class="card p-3 mb-3">
+                <h3>AI-Powered IoT Smart Waste Management System</h3>
+                <p>A comprehensive project integrating AI and IoT for efficient waste segregation. Features real-time data monitoring, a web interface for user interaction, and a leaderboard to encourage community participation in waste management.</p>
+            </div>
+        </a>
+
+        <a href="https://demo-portfolio-orpin-eight.vercel.app/" target="_blank" style="text-decoration: none; color: inherit;">
+            <div class="card p-3 mb-3">
+                <h3>Demo Portfolio</h3>
+                <p>My personal demo portfolio, created using HTML and CSS. It was my first web project, where I experimented with layouts and hover effects to make the site interactive and visually engaging.</p>
+            </div>
+        </a>
+
+        <a href="https://cars-and-login-page.vercel.app/" target="_blank" style="text-decoration: none; color: inherit;">
+            <div class="card p-3 mb-3">
+                <h3>Action Figures Store and Login Page</h3>
+                <p>A responsive web page built with HTML, CSS, and Bootstrap, inspired by action figures and anime themes. Features hover effects on products and a simple login page to enhance interactivity.</p>
+            </div>
+        </a>
+
+        <a href="https://weather-report-tan-alpha.vercel.app/" target="_blank" style="text-decoration: none; color: inherit;">
+            <div class="card p-3 mb-3">
+                <h3>Weather Report</h3>
+                <p>A web app built with HTML, CSS, and JavaScript, implementing API handling and the JSON method to fetch live weather data. The interface is responsive and interactive, with hover effects to improve user experience.</p>
+            </div>
+        </a>
+    </section>
+
+    <section class="achievements-section">
+        <h2>Achievements</h2>
+        <div class="achievements-container">
+            <div class="card special-card p-3 mb-3">
+                <h3>National Level Sports</h3>
+                <p>Represented at Nationals in Softball and Tennis-Volleyball; building discipline and teamwork.</p>
+            </div>
+
+            <div class="card special-card p-3 mb-3">
+                <h3>NCC A-Certificate</h3>
+                <p>Earned the NCC A-Certificate; which shows my leadership, discipline, and service mindset.</p>
+            </div>
+
+            <div class="card special-card p-3 mb-3">
+                <h3>Prototype Achievements (AI-Powered IoT Smart Waste Management System)</h3>
+                <p>- 1st Place at the Innovation Day Prototype Presentation, organized by the Department of IT, Siddhartha Academy of Higher Education(a Deemed to be University) on 15th October 2025.</p>
+                <p>- 2nd Place at the Buildathon, organized by the CIVIL Department, Anurag University on 15th September 2025.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-section">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML & CSS</h3>
+                <p>Foundation in responsive web design and layout structure for modern websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Design & Creativity</h3>
+                <p>Experience in UI/UX visualization, poster designing, and digital art sketching.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Presentation Skills</h3>
+                <p>Confident communicator and engaging presenter in technical events.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h2>Connect with Me</h2>
+        <a href="https://instagram.com/jennith_k" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/in/jennith-pranay-kaile-595761320/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/jennithk" target="_blank">GitHub</a>
+    </section>
+
+</body>
+
+</html>
